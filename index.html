@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Sansürle uygulaması için kullanım yardımı ve iletişim.">
+<title>Sansürle destek</title>
+<style>
+  :root {
+    --paper: #f2f6f5;
+    --ink: #14201f;
+    --muted: #4c5f5c;
+    --ocean: #006359;
+    --line: #cddad7;
+    --notice: #dcebe8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0e1716;
+      --ink: #e8f0ee;
+      --muted: #a3b5b1;
+      --ocean: #59e0c7;
+      --line: #2b3b38;
+      --notice: #17302c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+    overflow-wrap: break-word;
+  }
+  h1, h2, h3 { line-height: 1.25; text-wrap: balance; }
+  h1 { margin: 0 0 1.5rem; font-size: 2rem; }
+  h2 { margin: 2.5rem 0 0.75rem; font-size: 1.3rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul, ol { margin: 0 0 1rem; padding-left: 1.25rem; }
+  h3 { margin: 1.5rem 0 0.35rem; font-size: 1.0625rem; }
+  li { margin-bottom: 0.75rem; }
+  a { color: var(--ocean); text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 3px solid var(--ocean); outline-offset: 3px; border-radius: 2px; }
+  .notice {
+    padding: 0.9rem 1.1rem;
+    background: var(--notice);
+    border-radius: 0.75rem;
+    font-weight: 600;
+  }
+  @media (max-width: 26rem) {
+    main { padding-top: 2rem; }
+  }
+  @media print {
+    body { background: #fff; color: #000; }
+    main { max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sansürle destek</h1>
+  <p>Sansürle, fotoğraf ve ekran görüntülerindeki kişisel bilgileri bulup kapatmana yardım eder. iOS 18 veya iPadOS 18 ve üzerinde çalışır.</p>
+  <p class="notice">Otomatik algılama bazı bilgileri kaçırabilir, paylaşmadan önce kontrol et.</p>
+
+  <h2>Nasıl kullanılır?</h2>
+  <ol>
+    <li>Bir fotoğraf seç veya panodan yapıştır. Başka bir uygulamadaki tek bir görseli Paylaş menüsünden de gönderebilirsin.</li>
+    <li>Bulunan alanlar kapalı gelir. Bir alanı açmak veya yeniden kapatmak için üzerine dokun. Eksik kalan yerleri <strong>Ekle</strong> ile kapat.</li>
+    <li><strong>Önizle</strong>’ye dokun ve sonucu yakınlaştırarak kontrol et. Onayladıktan sonra paylaş veya Fotoğraflar’a kaydet.</li>
+  </ol>
+
+  <h2>Sık sorulan sorular</h2>
+  <h3>Bir bilgi neden bulunmadı?</h3>
+  <p>Küçük, bulanık, eğik veya el yazısı metinler gözden kaçabilir. Bu alanları <strong>Ekle</strong> ile elle kapat.</p>
+  <h3>Asıl fotoğrafım değişir mi?</h3>
+  <p>Hayır. Sansürle her zaman yeni bir PNG kopyası oluşturur.</p>
+  <h3>Kopya neden daha küçük?</h3>
+  <p>Bellek kullanımını sınırlamak için kopya uygulamada en çok 12, paylaşım menüsünden açtığında en çok 2 megapiksel olur. Daha yüksek çözünürlük için görseli uygulamadan aç.</p>
+  <h3>Kopyayı kaydedemiyorum, ne yapmalıyım?</h3>
+  <p>Ayarlar’da Sansürle için fotoğraf ekleme iznini aç ve cihazında boş alan olduğunu kontrol et. İzin vermeden de <strong>Paylaş</strong>’ı kullanabilirsin.</p>
+  <h3>Paylaş menüsünde Sansürle’yi göremiyorum.</h3>
+  <p>Tek bir görsel seçtiğinden emin ol. Uygulama sırasının sonundaki Daha Fazla’ya dokunup Sansürle’yi listeye ekle.</p>
+  <h3>Görsel açılmıyor.</h3>
+  <p>Paylaşım menüsünden 16 MB’a, uygulamadan 96 MB’a kadar görsel açabilirsin. Büyük dosyaları uygulamadan açmayı dene.</p>
+
+  <h2>İletişim</h2>
+  <p>Sorun ve önerilerin için <a href="mailto:yusuffurkanaksar19@gmail.com">yusuffurkanaksar19@gmail.com</a> adresine yazabilirsin. Mesajına sansürlenmemiş görsel ekleme.</p>
+  <p><a href="privacy.html">Gizlilik politikası</a></p>
+</main>
+</body>
+</html>

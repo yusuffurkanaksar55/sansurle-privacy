@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Sansürle uygulamasının ve paylaşım uzantısının gizlilik politikası.">
+<title>Sansürle gizlilik politikası</title>
+<style>
+  :root {
+    --paper: #f2f6f5;
+    --ink: #14201f;
+    --muted: #4c5f5c;
+    --ocean: #006359;
+    --line: #cddad7;
+    --notice: #dcebe8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0e1716;
+      --ink: #e8f0ee;
+      --muted: #a3b5b1;
+      --ocean: #59e0c7;
+      --line: #2b3b38;
+      --notice: #17302c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+    overflow-wrap: break-word;
+  }
+  h1, h2 { line-height: 1.25; text-wrap: balance; }
+  h1 { margin: 0 0 1.5rem; font-size: 2rem; }
+  h2 { margin: 2.5rem 0 0.75rem; font-size: 1.3rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 0.75rem; }
+  a { color: var(--ocean); text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 3px solid var(--ocean); outline-offset: 3px; border-radius: 2px; }
+  dl {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 0.35rem 1.25rem;
+    margin: 0 0 1.75rem;
+    padding: 1rem 0;
+    border-block: 1px solid var(--line);
+  }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  .notice {
+    padding: 0.9rem 1.1rem;
+    background: var(--notice);
+    border-radius: 0.75rem;
+    font-weight: 600;
+  }
+  @media (max-width: 26rem) {
+    main { padding-top: 2rem; }
+    dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    dd + dt { margin-top: 0.6rem; }
+  }
+  @media print {
+    body { background: #fff; color: #000; }
+    main { max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sansürle gizlilik politikası</h1>
+
+  <dl>
+    <dt>Yürürlük tarihi</dt>
+    <dd><time datetime="2026-12-26">26 Aralık 2026</time></dd>
+    <dt>Geliştirici</dt>
+    <dd>Yusuf Furkan Aksar</dd>
+    <dt>İletişim</dt>
+    <dd><a href="mailto:yusuffurkanaksar19@gmail.com">yusuffurkanaksar19@gmail.com</a></dd>
+  </dl>
+
+  <p>Sansürle ve paylaşım uzantısı senden veri toplamaz. Görselleri cihazında işler. Uygulamanın sunucusu yoktur, hesap açman gerekmez. Reklam, takip, kullanım analizi veya üçüncü taraf yazılım paketi içermez. Verilerini kimseyle paylaşmaz.</p>
+
+  <h2>Görsele erişim</h2>
+  <p>iOS fotoğraf seçicisi Sansürle’ye yalnızca seçtiğin görseli verir. Tüm arşivini okumak için izin istemeyiz. Seçtiğin fotoğrafın aslı yalnızca iCloud’daysa iOS onu önce cihazına indirebilir. Panoyu yalnızca <strong>Panodan yapıştır</strong> düğmesine dokunduğunda okuruz. Başka bir uygulamadan Sansürle’ye gönderdiğin görseli de aynı şekilde cihazında işleriz.</p>
+  <p>iOS, panodan veya başka bir uygulamadan görsel aktarırken geçici bir dosya oluşturabilir. Sansürle bu dosyayı yalnızca okur, kopyasını saklamaz. iOS, okuma bittiğinde dosyayı siler.</p>
+
+  <h2>Düzenleme ve saklama</h2>
+  <p>Görselde telefon, IBAN, T.C. kimlik numarası, kart numarası, e-posta, plaka, isim, yüz, QR kod ve barkod ararız. Bunları yalnızca kapatılacak alanları bulmak için kullanırız. Arama cihazında gerçekleşir. Yüzlerin yalnızca görseldeki yerini belirleriz, kime ait olduklarını saptamayız.</p>
+  <p>Görseli, tanınan metni ve düzenleme geçmişini dosyaya veya günlüklere yazmayız. Tanınan metin yalnızca tarama sırasında bellekte bulunur. Görsel, hazırlanan kopya ve düzenleme geçmişi ise görseli kapattığında, yeni bir görsel açtığında ya da uygulama veya uzantı sonlandığında bellekten silinir. Kalıcı kayıt tutmadığımız için silmen gereken bir hesap veya geçmiş yoktur.</p>
+
+  <h2>Kaydetme ve paylaşma</h2>
+  <p class="notice">Otomatik algılama bazı bilgileri kaçırabilir, paylaşmadan önce kontrol et.</p>
+  <p>Kapattığın alanlar yeni bir PNG kopyasının piksellerine işlenir. Açık bıraktığın alanlar kopyada görünür kalır. Kaynağın konum bilgisi ve diğer EXIF verileri kopyaya taşınmaz. Önizlemede bu kopyayı görürsün. Asıl görsel değişmez.</p>
+  <p>Önizlemeyi onayladıktan sonra ne yapacağına sen karar verirsin.</p>
+  <ul>
+    <li><strong>Fotoğraflara Kaydet</strong> yalnızca arşivine yeni bir kopya ekleme izni ister. <a href="https://support.apple.com/tr-tr/108782">iCloud Fotoğrafları</a> açıksa iOS bu kopyayı iCloud’a yükleyebilir ve diğer aygıtlarınla eşzamanlayabilir. Kapalıysa ve iCloud Yedekleme açıksa kopya yedeğine girebilir.</li>
+    <li><strong>Paylaş</strong> ile kopyayı seçtiğin alıcıya veya uygulamaya gönderebilirsin. Alıcı kopyayı saklayabilir. Seçtiğin hizmetin gizlilik kuralları geçerlidir. Paylaşım menüsünde kopyalamayı seçersen iOS sansürlü kopyayı panoya koyar. Sansürle panoya kendiliğinden bir şey yazmaz.</li>
+  </ul>
+  <p>Kaydettiğin kopyayı <a href="https://support.apple.com/tr-tr/104967">Fotoğraflar’dan silebilirsin</a>. Silinen kopya 30 gün boyunca Son Silinenler albümünde kalır. Bu işlem alıcıya gönderdiğin kopyayı silmez.</p>
+  <p>Fotoğraf ekleme ve yapıştırma izinlerini istediğin zaman Ayarlar’dan değiştirebilirsin.</p>
+
+  <h2>Geliştiriciye ulaşabilecek bilgiler</h2>
+  <p>Sansürle görsellerini, tanınan metni veya kullanım bilgilerini geliştiriciye göndermez.</p>
+  <p>iOS’te analizleri uygulama geliştiricileriyle paylaşmayı açtıysan Apple, çökme raporlarını ve kullanım istatistiklerini geliştiriciye iletebilir. Bu bilgileri uygulama değil Apple toplar. Paylaşımı Ayarlar’da Gizlilik ve Güvenlik altındaki Analizler ve İyileştirmeler bölümünden kapatabilirsin. Uygulamayı TestFlight ile deniyorsan Apple, çökme raporlarını ve kullanım bilgilerini bu ayardan bağımsız olarak iletir. Bu bilgiler adını ve e-posta adresini içerebilir. TestFlight üzerinden gönderdiğin geri bildirimler ve ekran görüntüleri de geliştiriciye ulaşır.</p>
+  <p>Bize e-posta gönderirsen adresin ve yazdıkların geliştiriciye ulaşır. Bunları yalnızca sana yanıt vermek için kullanırız. Silinmesini istersen aynı adrese yazabilirsin.</p>
+  <p>Bu sayfa GitHub Pages üzerinde yayımlanır. Sayfayı uygulamadaki bağlantıdan veya tarayıcından açtığında GitHub, güvenlik amacıyla IP adresini kaydeder. Sayfayı açman uygulamadaki görselleri veya tanınan metni göndermez.</p>
+
+  <h2>İletişim</h2>
+  <p>Gizlilikle ilgili soruların için <a href="mailto:yusuffurkanaksar19@gmail.com">yusuffurkanaksar19@gmail.com</a> adresine yazabilirsin.</p>
+</main>
+</body>
+</html>
